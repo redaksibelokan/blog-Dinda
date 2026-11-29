@@ -4,7 +4,7 @@ category: Cerpen
 published: true
 published_on: 2024-03-06
 deck: Cerpen yang diadaptasi menjadi film pendek dengan judul yang sama.
-cover: /assets/uploads/11192-1.jpg
+cover: /assets/uploads/11481.jpg
 cover_alt: Cover Cerpen "Di Balik Jeruji Besi"
 featured: true
 sourceName: Cerpen
