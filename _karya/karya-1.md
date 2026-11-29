@@ -2,7 +2,10 @@
 title: Perempuan yang Terlelap dalam Duka
 category: Cerpen
 published: true
+published_on: 2025-03-02
 deck: Kumpulan cerita tentang ketidakadilan, kekerasan, dan pengalaman perempuan.
+cover: /assets/uploads/11475.jpg
+cover_alt: Cover Cerita Pendek Perempuan yang Terlelap dalam Duka
 featured: true
 sourceName: Kumpulan cerpen
 source: https://id.linkedin.com/in/adindadestianaaisyah
