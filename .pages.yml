@@ -17,7 +17,7 @@ content:
     format: yaml-frontmatter
     filename:
       template: "{year}-{month}-{day}-{hour}{minute}{second}-{primary}.md"
-      field: create
+      field: false
     view:
       primary: title
       fields: [title, published, category, published_on, featured]
